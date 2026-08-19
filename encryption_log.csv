@@ -1,0 +1,3 @@
+log_id,timestamp,data_type,sensitivity_score,threat_level,failed_attempts,encryption_type,key_length_bits,security_score,gdpr_compliant,hipaa_compliant,status
+1,2026-04-30T08:11:02.219016,General,5.5,Critical,0,AES-256,256,92.8,True,True,success
+2,2026-04-30T08:13:34.265453,General,5.0,Normal,0,AES-128,128,62.5,False,False,success
